@@ -26,7 +26,7 @@ function PlantsearchPage() {
                     flex-direction: row;
                     align-items: center;
                     justify-content: flex-start;
-                    width: 37vh;`}
+                    width: 41vh;`}
             >
                 <img src="src/assets/icons/search_icon.png"
                     css={css`
@@ -49,7 +49,7 @@ function PlantsearchPage() {
                     flex-direction: row;
                     align-items: center;
                     justify-content: flex-start;
-                    width: 37vh;
+                    width: 40vh;
                     margin-bottom: 1vh;`}>
                     <Box sx={{ minWidth: 120 }}
                         css={css`
@@ -149,7 +149,7 @@ function PlantsearchPage() {
                 <div
                     css={css`
                     align-items: self-start;
-                    width: 37vh;`}
+                    width: 40vh;`}
                 >
                     <h2>
                         Results:

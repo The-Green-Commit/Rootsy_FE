@@ -9,7 +9,8 @@ function PlantsList() {
     return (
         <ul
             css={css`
-            paddin-left: initial;`}
+            paddin-left: initial;
+            padding: 0;`}
         >
             <li
                 css={css`
